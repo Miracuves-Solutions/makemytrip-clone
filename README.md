@@ -1,130 +1,50 @@
-# Makemytrip Clone — White-Label Travel & Booking Marketplace Platform by Miracuves
+# MakeMyTrip Clone by Miracuves
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxmmt.mimeld.com)
-[![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/makemytrip-clone/)
-[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/makemytrip-clone/#features)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/makemytrip-clone/#features)
+MakeMyTrip clone for flight, hotel, car and tour booking: white-label travel app with supplier APIs.
 
-**mxmmt** is a production-ready, white-label Makemytrip clone: a complete travel & booking marketplace with traveler, supplier, and admin panels — delivered with **100% source code ownership** in **6 working days**.
+**[See the live demo](https://miracuves.com/makemytrip-clone/#demo)** · **[Solution page](https://miracuves.com/makemytrip-clone/)** · **[Talk to us](https://miracuves.com/contact/)**
 
-> ✈️ **See it running before you talk to anyone.** Live traveler app, agent dashboard, and admin console — demo credentials are printed on the [solution page](https://miracuves.com/makemytrip-clone#demo). No sales call required.
+## Main features
 
----
+- Flight Search & Booking
+- Hotel Search & Booking
+- Bus & Train Tickets
+- Cabs & Airport Transfers
+- Holidays, Activities & Homestays
+- One Checkout for Everything
+- Wallet & Gift Cards
+- Loyalty Program
+- Visa, Forex & Cover
+- Smart Itinerary Builder
+- My Trips Dashboard
+- Timely Alerts
 
-## 🚀 Live Demos
+## Price
 
-| Environment | URL | What you can test |
-|---|---|---|
-| 📱 Traveler App | [mas.mimeld.com](https://mas.mimeld.com) | Search, compare, book, manage itineraries |
-| 🌐 Web Booking | [mxmmt.mimeld.com](https://mxmmt.mimeld.com) | Full travel experience in the browser |
-| 🏨 Agent Dashboard | [Solution page → Demo](https://miracuves.com/makemytrip-clone#demo) | Inventory, bookings, pricing, customer support |
-| 🛠️ Admin Console | [Solution page → Demo](https://miracuves.com/makemytrip-clone#demo) | Partners, categories, commissions, fraud, analytics |
+| Edition | One-time price (USD) |
+|---|---|
+| Web app | $1,599 |
+| Web app with Android and iOS apps | $3,999 |
 
-Demo credentials for all environments: **[miracuves.com/makemytrip-clone → Demo section](https://miracuves.com/makemytrip-clone/#demo)**
+Prices checked 29 December 2026. The [solution page](https://miracuves.com/makemytrip-clone/#pricing) always shows the current price.
 
----
+## What is included
 
-## ✨ What Makes This Makemytrip Clone Different
+- Full source code, handed over to you
+- Your name, logo and colors
+- Delivery in 6 working days for the ready-made build; custom work is scoped separately
+- 60 days of guidance, 6 months of priority bug fixes and 12 months of Android and iOS compliance updates
 
-Most travel scripts stop at "search + book a hotel." This platform ships with the features that actually run a travel *business*:
+The full list is in [what's included](https://miracuves.com/makemytrip-clone/#included), and common questions are answered in the [FAQ](https://miracuves.com/makemytrip-clone/#faq).
 
-- **Multi-Modal Inventory** — hotels, flights, packages, cars, transfers, activities — all bookable from the same flow, with one unified cart and checkout
-- **Supplier API Aggregator** — plug into booking engines (Amadeus, Sabre, HotelBeds, Expedia) for live inventory — not just a static catalog
-- **Dynamic Pricing Engine** — rule-based + ML pricing per route, season, and remaining-inventory — same engines Booking and MakeMyTrip run
-- **360° Trip Builder** — drag-and-drop day-by-day itinerary builder with maps, weather, and curated experiences — what OTAs are racing to copy
-- **White-Label for Agencies** — sub-domain per travel agent with their branding, customers, and commission — white-label-of-white-label built in
+## About this repository
 
-## 📦 Core Features
+This is a product overview. The source code is delivered to clients on purchase and is not published here.
 
-**Traveler:** search & compare · filters by price · reviews · secure checkout · itinerary management · cancellation · multi-payment · loyalty rewards · multi-language
+## About Miracuves
 
-**Agent/Operator:** inventory management · booking management · pricing tools · customer messaging · reviews · analytics · payout requests
-
-**Admin:** partner onboarding · category & city management · commission engine · dispute resolution · fraud detection · analytics reports
-
-## 🏗️ Architecture
-
-```mermaid
-flowchart LR
-    A[Traveler App<br/>Flutter]
-    B[Web Booking<br/>Responsive]
-    W[Agent Dashboard]
-    AD[Admin Console]
-    A --> G[REST API<br/>Node.js]
-    B --> G
-    W --> G
-    AD --> G
-    G --> DB[(MongoDB)]
-    G --> SUP[Supplier APIs<br/>Amadeus/Sabre]
-    SUP --> A
-    SUP --> B
-    G --> PAY[Multi-Gateway<br/>Multi-Currency]
-```
-
-**Stack:** Flutter mobile apps (Android + iOS) · Node.js or Laravel backend · MongoDB for inventory · Elasticsearch for search · Redis for session and pricing cache · Stripe, Razorpay, PayPal, regional gateways; multi-currency support
-
-## 📋 What’s Included
-
-- ✅ Full source code — backend, web, mobile apps, panels (no encryption, no license locks)
-- ✅ Deployment to your servers & app store submission assistance
-- ✅ Your branding — white-label rename, logo, colors, domain
-- ✅ 60 days post-launch support + 12 months of free updates
-- ✅ Documentation & handover
-
-**Pricing:** from **$2,899**, transparent on the [solution page](https://miracuves.com/makemytrip-clone/#features) — no "contact us for quote" games.
-
-## 🆚 Why Not Build From Scratch?
-
-Custom travel platforms run $80k–$500k and 6–12 months. A proven white-label base gets you to market in 6 working days for a fraction of that, with your budget preserved for supplier contracts and marketing.
-
-## 📚 Resources
-
-- 📖 [Makemytrip Clone — Full Solution Page](https://miracuves.com/makemytrip-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does a Travel App Cost in 2026?](https://miracuves.com/makemytrip-clone#features) pricing breakdown & what's included
-- 📝 [Best Makemytrip Clone Script in 2026](https://miracuves.com/makemytrip-clone#features) features, pricing & launch guide
-- 🧠 [Multi-Modal Booking Is the New Travel Stack](https://miracuves.com/makemytrip-clone#features) hotels + flights + experiences in one cart
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/makemytrip-clone#faq) every claim we make, verified
-- 💻 [Makemytrip Clone — Technical Stack](https://miracuves.com/makemytrip-clone#techstack) languages, databases, infra, payments, hosting
-- 🔄 [Makemytrip Clone — How It Works / User Flow](https://miracuves.com/makemytrip-clone#flow) step-by-step product walkthrough
-
-## 🏢 About Miracuves
-
-[Miracuves Solutions](https://miracuves.com) builds white-label clone apps and custom software from Mumbai, India — 90+ ready-made solutions, live demos for every product, transparent pricing, and delivery in 6 working days. Operating since 2010.
-
-**Talk to us:** [WhatsApp](https://wa.me/919830009649) · [Schedule a consultation](https://miracuves.com/schedule-consultation/) · [miracuves.com](https://miracuves.com)
+[Miracuves](https://miracuves.com/) is a software company in Mumbai, India, building ready-made and custom software since 2010. Every figure we publish is explained in our [facts ledger](https://miracuves.com/facts/), and client work is in the [portfolio](https://miracuves.com/portfolio/).
 
 ---
 
-### ⚠️ Note on This Repository
-
-This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/makemytrip-clone/#features). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
-
-*Keywords: makemytrip clone, makemytrip clone script, travel booking, OTA platform, hotel booking, flight booking, white label travel, Flutter travel app, Node.js travel platform*
-
----
-
-<!--
-══════════════════════════════════════════════════
-TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
-══════════════════════════════════════════════════
-{APP_NAME}        Makemytrip Clone
-{MX_NAME}         mxmmt
-{CATEGORY}        Travel & Booking Marketplace Platform
-{DEMO_WEB}        mxmmt.mimeld.com
-{PRICE}           $2,899
-{SLUG}            makemytrip-clone
-{SOLUTION_URL}    https://miracuves.com/makemytrip-clone/
-{VERTICAL}        travel_booking
-
-See /tmp/verticals/travel_booking.txt for the vertical config used to generate this README.
-══════════════════════════════════════════════════
--->
-
----
-
-## 🏛️ Sovereign Architecture & Institutional Engineering Reference
-
-For technical teams evaluating enterprise-scale deployments, custom white-label licensing, or sovereign source code ownership:
-
-- **100% Full Source Code Ownership:** Production-grade native mobile (iOS/Android) and distributed web microservices deployed to your own private AWS/GCP cloud.
-- **Zero Marketplace Take-Rates:** Retain 100% of platform gross merchandise volume (GMV) and transaction revenue with sovereign billing infrastructure.
+Third-party names and trademarks belong to their owners. Miracuves is not affiliated with, endorsed by or sponsored by them.
